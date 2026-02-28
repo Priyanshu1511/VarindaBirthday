@@ -1,0 +1,115 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    cursor:none;
+    }
+    
+    body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(-45deg,#fee9f7,#e8f5fe,#fef2e8,#f0ffe8);
+    background-size:400% 400%;
+    animation:gradientBG 15s ease infinite;
+    font-family:'Arial Rounded MT Bold',Arial;
+    overflow:hidden;
+    }
+    
+    /* cursor */
+    .cursor{
+    width:20px;
+    height:20px;
+    background:pink;
+    border-radius:50%;
+    position:fixed;
+    pointer-events:none;
+    mix-blend-mode:difference;
+    z-index:999;
+    }
+    
+    /* container */
+    .container{
+    text-align:center;
+    z-index:1;
+    }
+    
+    h1{
+    font-size:3.5rem;
+    color:#ff69b4;
+    margin-bottom:2rem;
+    opacity:0;
+    }
+    
+    .greeting{
+    font-size:1.5rem;
+    color:#8a2be2;
+    margin-bottom:3rem;
+    min-height:2em;
+    }
+    
+    /* button */
+    .cta-button{
+    padding:1rem 2rem;
+    font-size:1.2rem;
+    background:linear-gradient(45deg,#ff69b4,#ff99cc);
+    border:none;
+    border-radius:50px;
+    color:white;
+    cursor:pointer;
+    opacity:0;
+    }
+    
+    /* singer section */
+    .music-selection{
+    margin-top:40px;
+    }
+    
+    .singer-options{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    }
+    
+    .singer-card{
+    width:180px;
+    cursor:pointer;
+    transition:.3s;
+    }
+    
+    .singer-card img{
+    width:160px;
+    height:160px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid #ff69b4;
+    box-shadow:0 6px 18px rgba(0,0,0,.2);
+    transition:.3s;
+    }
+    
+    .singer-card:hover img{
+    transform:scale(1.08);
+    box-shadow:0 12px 28px rgba(255,105,180,.5);
+    }
+    
+    .singer-name{
+    margin-top:12px;
+    font-size:18px;
+    font-weight:600;
+    color:#ff69b4;
+    }
+    
+    /* floating emojis */
+    .floating{
+    position:absolute;
+    pointer-events:none;
+    opacity:0;
+    }
+    
+    @keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+    }
